@@ -1,0 +1,28 @@
+name: Bug report
+description: Report incorrect classification, enforcement, or MCP behaviour
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include the banner text or a minimal reproduction where possible.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Assentia version
+      placeholder: 1.0.0
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: Python 3.13, Windows 11, Chromium 140

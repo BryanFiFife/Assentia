@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="180" viewBox="0 0 820 180" role="img" aria-labelledby="title desc">
+  <title id="title">Assentia</title>
+  <desc id="desc">Assentia wordmark with a shield and consent gate motif.</desc>
+  <rect width="820" height="180" rx="24" fill="#0b1020"/>
+  <path d="M84 32 132 50v38c0 34-19 58-48 70-29-12-48-36-48-70V50z" fill="none" stroke="#77e6c5" stroke-width="8"/>
+  <path d="M63 91h42M84 70v42" stroke="#77e6c5" stroke-width="8" stroke-linecap="round"/>
+  <text x="166" y="96" fill="#f5f7fb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="62" font-weight="700" letter-spacing="1">Assentia</text>
+  <text x="169" y="132" fill="#aab3c5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20">delegated consent enforcement for autonomous agents</text>
+</svg>
