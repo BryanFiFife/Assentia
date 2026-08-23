@@ -33,9 +33,10 @@ HTML = """
 
 
 def test_real_browser_does_not_accept_under_essential_policy() -> None:
-    executable = os.environ.get("ASSENTIA_CHROMIUM_EXECUTABLE", "/usr/bin/chromium")
+    executable = os.environ.get("ASSENTIA_CHROMIUM_EXECUTABLE")
     with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True, executable_path=executable)
+        # Without an explicit executable, Playwright uses its own managed Chromium.
+        browser = p.chromium.launch(headless=True, **({"executable_path": executable} if executable else {}))
         page = browser.new_page()
         page.set_content(HTML)
         text = page.locator("body").inner_text()
